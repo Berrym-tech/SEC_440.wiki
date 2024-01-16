@@ -38,6 +38,30 @@
 * commit save
 
 ## VYOS Config
+### Vyos01
+
+* set high-availability vrrp group MASTER
+* set high-availability vrrp group MASTER vrid 151
+* set high-availability vrrp group MASTER interface eth0
+* set high-availability vrrp group MASTER address 10.0.17.101/24
+* set high-availability vrrp group MASTER priority 200
+* set high-availability vrrp group LAN
+* set high-availability vrrp group LAN vrid 10
+* set high-availability vrrp group LAN interface eth1
+* set high-availability vrrp group LAN address 10.0.5.1/24
+* set high-availability vrrp group LAN priority 200
+* commit save
+
+### Vyos02
+
+* set high-availability vrrp group MASTER
+* set high-availability vrrp group MASTER vrid 151
+* set high-availability vrrp group MASTER interface eth0
+* set high-availability vrrp group MASTER address 10.0.17.101/24
+* set high-availability vrrp group MASTER priority 100
+* commit save
+
+
 ## Workstations (Servers)
 ## Web Server (Apache)
 ## SSH MFA on Web01
