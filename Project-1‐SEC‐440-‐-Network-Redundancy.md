@@ -84,6 +84,11 @@
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/258d3551-f7d4-44b9-887a-53b777f350c9)
 
 ## Web Server (Apache)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/93d972f0-f709-49ce-938e-6a292f9d5adb)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/7923c21a-12e1-4dfb-ae52-d90325a3cef5)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/75092960-c9d9-40ed-87cd-822c8345da2d)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ce091e6a-87ce-4dd7-b17e-387f53622ac3)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ded02807-fabe-40d7-b2e1-6124791cf40b)
 
 ## SSH MFA on Web01
 
