@@ -67,7 +67,24 @@
 * commit save
 
 ## Workstations (Servers)
+### Xubuntu-WAN
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/8f5f78bb-0236-462e-a087-e789b6114144)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e4e5720d-483c-46af-b468-d4cfc55d6849)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d4696a8c-e984-4c94-a9f5-6496b909528d)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d0e5fea5-fa42-456a-a25d-97fe76c39c91)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e3caca70-8ecb-481d-b85d-8bddbac40dc6)
+
+### Xubuntu-LAN
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/fc029a33-dd90-4b9b-84f5-c66dc0b4151f)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/eb7eb057-1876-46ad-88f5-55b180a05f3a)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/6b3a652f-eb35-4608-abea-2c1a04705ad8)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/84d8a8b3-2d62-47cd-816c-b9c53be20c3e)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/3f1a2c14-d875-4d61-bda7-ea8ec8c324a0)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/f2d80206-6359-44b2-b16c-a8a703b39ae5)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/258d3551-f7d4-44b9-887a-53b777f350c9)
+
 ## Web Server (Apache)
+
 ## SSH MFA on Web01
 
 # Reflection
