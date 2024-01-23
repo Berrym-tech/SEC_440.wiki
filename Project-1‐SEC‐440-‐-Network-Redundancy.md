@@ -19,6 +19,13 @@
 * set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 * set system name-server 10.0.17.2
 * set system host-name Maxwell-vyos01
+* set nat destination rule 10 description 'HTTP to Web01 Via LAN'
+* set nat destination rule 10 destination port 80
+* set nat destination rule 10 protocol tcp
+* set nat destination rule 10 inbound-interface 'eth0'
+* set nat destination rule 10 translation address 10.0.5.100
+* set nat destination rule 10 translation port 80
+ping 
 * commit save
 
 ### VYOS 2
