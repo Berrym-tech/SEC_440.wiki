@@ -89,6 +89,14 @@
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/75092960-c9d9-40ed-87cd-822c8345da2d)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ce091e6a-87ce-4dd7-b17e-387f53622ac3)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ded02807-fabe-40d7-b2e1-6124791cf40b)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/84ed7aea-9e1e-4942-a2a4-6b3175dcf76f)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/94551186-16c5-468b-8e5e-0b618ef8d14a)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/0db3bbee-dc48-4239-b0be-029d76010873)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/0f4c110c-8d4e-4cea-830b-45f5bd55ebc4)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/634c0a85-9572-4412-8a4c-14ad58e51c59)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/caa66d0b-3e71-4305-88ab-ca3393eb4635)
+
+Changed root password to B@seb@ll2o2o!
 
 ## SSH MFA on Web01
 
