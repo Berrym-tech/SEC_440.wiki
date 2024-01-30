@@ -82,6 +82,9 @@ After this was done, I followed this next link to help me with installing and co
 
 https://www.questioncomputer.com/how-to-install-and-lab-keepalived-on-ubuntu-20-04-and-rocky-linux-8-5/
 
+Lastly here is what my keepalived.conf file looks like
+
+
 ## Ha2 Config
 
 Follow the screenshots below to see how to setup the Ha2 config
