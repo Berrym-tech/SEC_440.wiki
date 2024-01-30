@@ -11,7 +11,7 @@ The first step we need to take is to setup IOT on both our Vyos Firewalls. We ne
  
 Repeat those exact steps for Vyos2. Once this has been done enter the following commands to configure the OPT interface
 
-### Vyos01 Config
+## Vyos01 Config
 
 * set interfaces ethernet eth2 address 10.0.6.2/24
 * set interfaces ethernet eth2 description OPT
@@ -21,9 +21,14 @@ Repeat those exact steps for Vyos2. Once this has been done enter the following 
 * set high-availability vrrp group OPTgroup priority 200
 * set service dns forwarding allow-from 10.0.6.0/24
 * set service dns forwarding listen-address 10.0.6.1
+* set nat source rule 20 description "OPT to WAN"
+* set nat source rule 20 outbound-interface eth0
+* set nat source rule 20 source address 10.0.6.0/24
+* set nat source rule 20 translation address masquerade
+* set nat destination rule 10 translation address 10.0.6.10
 * commit; save
 
-### Vyos02 Config
+## Vyos02 Config
 
 * set interfaces ethernet eth2 address 10.0.6.3/24
 * set interfaces ethernet eth2 description OPT
@@ -33,4 +38,9 @@ Repeat those exact steps for Vyos2. Once this has been done enter the following 
 * set high-availability vrrp group OPTgroup priority 100
 * set service dns forwarding allow-from 10.0.6.0/24
 * set service dns forwarding listen-address 10.0.6.1
+* set nat source rule 20 description "OPT to WAN"
+* set nat source rule 20 outbound-interface eth0
+* set nat source rule 20 source address 10.0.6.0/24
+* set nat source rule 20 translation address masquerade
+* set nat destination rule 10 translation address 10.0.6.10
 * commit; save
