@@ -64,6 +64,23 @@ After this was done I decided to move on and configure networking on my ubuntu s
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ef32d06f-0791-44ac-921e-d2308b9668bf)
 
+Now that we have internet we can install HAProxy and configure it:
+
+* Sudo apt install haproxy
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/8f9f495e-f7a1-46f5-b29a-aac189a0c153)
+
+Next we need to run the command:
+
+* nano haproxy.cfg to edit the config file
+
+I used this link to finish setting up HAProxy:
+
+https://www.digitalocean.com/community/tutorials/how-to-use-haproxy-to-set-up-http-load-balancing-on-an-ubuntu-vps
+
+After this was done, I followed this next link to help me with installing and configuring keepalived:
+
+https://www.questioncomputer.com/how-to-install-and-lab-keepalived-on-ubuntu-20-04-and-rocky-linux-8-5/
 
 ## Ha2 Config
 
@@ -80,5 +97,25 @@ Then I created an Admin user on the server to make my life easier
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/54faa729-70a2-40d6-9659-80319b5d84cd)
 
 After this was done I decided to move on and configure networking on my ubuntu server
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/4ed5e78f-d5ad-466d-954e-b04c31ecbccc)
+
+Now that we have internet we can install HAProxy and configure it:
+
+* Sudo apt install haproxy
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/18ee48de-b5fc-4088-b9d2-cf56943d32ec)
+
+Next we need to run the command:
+
+* nano haproxy.cfg to edit the config file
+
+I used this link to finish setting up HAProxy:
+
+https://www.digitalocean.com/community/tutorials/how-to-use-haproxy-to-set-up-http-load-balancing-on-an-ubuntu-vps
+
+After this was done, I followed this next link to help me with installing and configuring keepalived:
+
+https://www.questioncomputer.com/how-to-install-and-lab-keepalived-on-ubuntu-20-04-and-rocky-linux-8-5/
 
 ## Web02 Config
