@@ -58,6 +58,12 @@ Follow the screenshots below to see how to setup the Ha1 config
 
 Then I created an Admin user on the server to make my life easier
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a67ddb80-9060-451c-b528-69be43de68a0)
+
+After this was done I decided to move on and configure networking on my ubuntu server
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ef32d06f-0791-44ac-921e-d2308b9668bf)
+
 
 ## Ha2 Config
 
@@ -68,5 +74,11 @@ Follow the screenshots below to see how to setup the Ha2 config
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/7bcc02a5-1159-4b61-8f05-28675d010eea)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/bb42f685-581b-45a0-bfc9-8108fafcc7d2)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/67287856-cd5d-4089-af8e-c6530f701c40)
+
+Then I created an Admin user on the server to make my life easier
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/54faa729-70a2-40d6-9659-80319b5d84cd)
+
+After this was done I decided to move on and configure networking on my ubuntu server
 
 ## Web02 Config
