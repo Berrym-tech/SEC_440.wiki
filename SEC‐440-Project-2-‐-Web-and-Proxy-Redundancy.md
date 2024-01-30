@@ -26,6 +26,7 @@ Repeat those exact steps for Vyos2. Once this has been done enter the following 
 * set nat source rule 20 source address 10.0.6.0/24
 * set nat source rule 20 translation address masquerade
 * set nat destination rule 10 translation address 10.0.6.10
+* set nat destination rule 10 description "HTTP from Web01 from OPT"
 * commit; save
 
 ## Vyos02 Config
@@ -43,6 +44,7 @@ Repeat those exact steps for Vyos2. Once this has been done enter the following 
 * set nat source rule 20 source address 10.0.6.0/24
 * set nat source rule 20 translation address masquerade
 * set nat destination rule 10 translation address 10.0.6.10
+* set nat destination rule 10 description "HTTP from Web01 from OPT"
 * commit; save
 
 Now that we have our firewalls setup, we can move onto creating our Ha servers and our web02 server
@@ -127,3 +129,21 @@ Lastly here is what my keepalived.conf file looks like
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/5fc69e98-8f07-4945-9b60-b3f81ec2c154)
 
 ## Web02 Config
+
+Follow the commands and screenshots below to configure Web02:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/7566cc0e-8564-4e4c-8427-149f86b79b7c)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/160f7700-bb46-420f-a4fd-93a4717a424c)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ea591546-bfbc-4f99-abba-70c6e0a69bdf)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/33f03884-efbc-4c3f-b38a-9dfdf86bd273)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/5fc91b44-c90c-40f6-b0f6-792f03f13e44)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/402bdca6-3670-4549-81e4-69bd30eebe00)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/afeacf08-755a-4e7f-bf10-02e1e428fe1d)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/4f0d108c-8527-4143-8687-89557b3ea42e)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ace59822-7ebe-4bed-96a6-4657d148f6e7)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/5e4d5d20-3103-4fb3-8781-01fb6ad99779)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/8f3a04b1-a822-488d-a0ff-025f54f02be6)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/b91f3ff4-2717-4b8c-9f3a-efe41925100b)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ebcddfbf-4f7b-4a6a-8939-15dd5cfebf7c)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/8658d411-cd18-457f-8abb-55cb61b856b6)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/b2f0d646-77c3-4e80-8a5b-a95739475a39)
