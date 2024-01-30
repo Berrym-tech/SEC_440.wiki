@@ -106,10 +106,10 @@ I followed this link on how to disable SSH logons from root:
 
 https://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/disabling-ssh-logins-for-root/#Step-2.3A-Disable-SSH-logins-for-root
 
-After this was done I used this Link to help me setup MFA for SSH:
+After this was done I used these links to help me setup MFA for SSH:
 
 https://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/enabling-two-factor-authentication-for-ssh/
-
+https://www.ezeelogin.com/kb/article/how-to-install-google-authenticator-on-centos-ubuntu-323.html
 
 
 # Reflection
