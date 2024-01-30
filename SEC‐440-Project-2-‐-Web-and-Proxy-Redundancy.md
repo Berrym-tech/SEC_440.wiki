@@ -44,3 +44,29 @@ Repeat those exact steps for Vyos2. Once this has been done enter the following 
 * set nat source rule 20 translation address masquerade
 * set nat destination rule 10 translation address 10.0.6.10
 * commit; save
+
+Now that we have our firewalls setup, we can move onto creating our Ha servers and our web02 server
+## Ha1 Config
+
+Follow the screenshots below to see how to setup the Ha1 config
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/22ae249d-e791-481d-8969-a872e65f41d6)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/5db271c5-fe4b-479e-99e9-19a5665a797c)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/378930ec-a90c-4c9d-abf9-4bfa39c392ad)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/4b45f279-69b5-41fe-be5d-b25ace4492c5)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/356fa232-731b-4d0e-9dc6-77e72ce317be)
+
+Then I created an Admin user on the server to make my life easier
+
+
+## Ha2 Config
+
+Follow the screenshots below to see how to setup the Ha2 config
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ced7bab8-3eb4-47cb-826a-6d5d88de324b)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e1883221-3bb0-43d9-b27e-60ce601891c9)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/7bcc02a5-1159-4b61-8f05-28675d010eea)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/bb42f685-581b-45a0-bfc9-8108fafcc7d2)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/67287856-cd5d-4089-af8e-c6530f701c40)
+
+## Web02 Config
