@@ -84,6 +84,7 @@ https://www.questioncomputer.com/how-to-install-and-lab-keepalived-on-ubuntu-20-
 
 Lastly here is what my keepalived.conf file looks like
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/08fa73ed-ff14-4ec4-b6ff-47dba162b0a9)
 
 ## Ha2 Config
 
@@ -120,5 +121,7 @@ https://www.digitalocean.com/community/tutorials/how-to-use-haproxy-to-set-up-ht
 After this was done, I followed this next link to help me with installing and configuring keepalived:
 
 https://www.questioncomputer.com/how-to-install-and-lab-keepalived-on-ubuntu-20-04-and-rocky-linux-8-5/
+
+Lastly here is what my keepalived.conf file looks like
 
 ## Web02 Config
