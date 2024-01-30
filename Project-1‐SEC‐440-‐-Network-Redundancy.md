@@ -100,7 +100,17 @@ ping
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/634c0a85-9572-4412-8a4c-14ad58e51c59)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/caa66d0b-3e71-4305-88ab-ca3393eb4635)
 
-Changed root password to B@seb@ll2o2o!
+### Disable root ssh login and setup MFA
+
+I followed this link on how to disable SSH logons from root:
+
+https://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/disabling-ssh-logins-for-root/#Step-2.3A-Disable-SSH-logins-for-root
+
+After this was done I used this Link to help me setup MFA for SSH:
+
+https://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/disabling-ssh-logins-for-root/
+
+
 
 # Reflection
 
