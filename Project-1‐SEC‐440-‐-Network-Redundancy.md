@@ -108,7 +108,7 @@ https://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/disabl
 
 After this was done I used this Link to help me setup MFA for SSH:
 
-https://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/disabling-ssh-logins-for-root/
+https://www.a2hosting.com/kb/getting-started-guide/accessing-your-account/enabling-two-factor-authentication-for-ssh/
 
 
 
