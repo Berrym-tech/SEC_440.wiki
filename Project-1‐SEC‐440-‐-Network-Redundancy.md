@@ -1,6 +1,3 @@
-# Deliverables
-
-
 # Steps
 ## Update Net Adapters
 ### VYOS 1
