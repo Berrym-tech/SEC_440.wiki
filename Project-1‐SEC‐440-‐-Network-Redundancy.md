@@ -105,6 +105,6 @@ ping
 
 Changed root password to B@seb@ll2o2o!
 
-## SSH MFA on Web01
-
 # Reflection
+
+For this project, we had to configure a redundant network where we had 2 Firewalls where no matter what happened to one of them, the other would make it so that there was no downtime. To do this we had to configure both firewalls the same but with different IPs. Once the firewalls were configured properly and could connect to the internet, we had to configure them both with High-Availability which would make it so that they could have the same IP and one would be seen as a backup while the other would be seen as the master node. With this setup we could give our VM's IP addresses on the High-Availability IP Subnet and that way it could always get internet. With this in mind, I only ran into a slight problem while setting up DNS for the Firewalls 
