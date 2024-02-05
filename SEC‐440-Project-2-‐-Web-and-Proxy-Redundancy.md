@@ -1,3 +1,10 @@
+# Project Plan
+
+To start off this lab I want to configure my firewalls with a new Network adapter and, new High high-availability group and amend my Nat Destination and Source rules to allow the correct forwarding from the new network. 
+
+Once this is done I want to move onto configuring the new HA (High Availability) servers. I need to configure the IP's using Netplan and then once I have internet I need to install Keepalived and haproxy.
+
+After this is done I want to configure my Web02 server and to do this I need to give it internet and then install apache.
 # Steps
 
 The first step we need to take is to setup IOT on both our Vyos Firewalls. We need to start by adding a 3rd interface to each firewall as shown as below:
