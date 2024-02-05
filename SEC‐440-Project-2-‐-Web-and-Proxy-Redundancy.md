@@ -126,7 +126,7 @@ https://www.questioncomputer.com/how-to-install-and-lab-keepalived-on-ubuntu-20-
 
 Lastly here is what my keepalived.conf file looks like
 
-![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/5fc69e98-8f07-4945-9b60-b3f81ec2c154)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/2a7fc2d9-84b9-4f6f-8e96-0718d06c0aed)
 
 ## Web02 Config
 
