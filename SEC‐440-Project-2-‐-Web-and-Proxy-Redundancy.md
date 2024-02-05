@@ -147,3 +147,10 @@ Follow the commands and screenshots below to configure Web02:
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ebcddfbf-4f7b-4a6a-8939-15dd5cfebf7c)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/8658d411-cd18-457f-8abb-55cb61b856b6)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/b2f0d646-77c3-4e80-8a5b-a95739475a39)
+
+Lastly on Web02 you need to add the following firewall rules in order for everything to work
+
+* sudo -i
+* firewall-cmd --permanent --zone=public --add-port=80/tcp
+* firewall-cmd --permanent --zone=public --add-port=22/tcp
+* firewall-cmd --reload
