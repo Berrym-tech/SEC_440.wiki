@@ -76,6 +76,8 @@ Next we need to run the command:
 
 * nano haproxy.cfg to edit the config file
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e6c4e401-e740-4788-a834-706b7d15939c)
+
 I used this link to finish setting up HAProxy:
 
 https://www.digitalocean.com/community/tutorials/how-to-use-haproxy-to-set-up-http-load-balancing-on-an-ubuntu-vps
@@ -115,6 +117,8 @@ Now that we have internet we can install HAProxy and configure it:
 Next we need to run the command:
 
 * nano haproxy.cfg to edit the config file
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/6c45020d-bc70-4c58-9d4c-7cbc990a848e)
 
 I used this link to finish setting up HAProxy:
 
