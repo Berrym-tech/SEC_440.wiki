@@ -11,7 +11,7 @@ The first steps we need to do are a basic configuration of our 3 new VM's (u1, u
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/975aca2c-0f8b-4488-8092-49e06d444b65)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/268db95d-955a-40b0-9d06-429023599330)
 
-Repeat these steps for all the new VM's (u1, u2, u3)
+Repeat these steps for all the new VM's (u1, u2, u3). After you have repeated this on all 3 follow the config steps below:
 
 ## U1 Setup
 
@@ -20,7 +20,7 @@ Repeat these steps for all the new VM's (u1, u2, u3)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/c31a8456-1f0f-4a0b-acd0-4769ffecf3e6)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/eba7ecdd-f4c5-4057-960f-db3ae0daecc3)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/444ef70b-bb40-4bef-bfc3-b8e0da568bbb)
-![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/66d19aa6-e693-41c4-90f1-bfcb8840cd61)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/da663993-3802-4e20-b770-33f1b137bed2)
 
 ## U2 Setup
 
@@ -29,7 +29,7 @@ Repeat these steps for all the new VM's (u1, u2, u3)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/85adb8ba-0771-4559-b93f-891b2c55503c)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/b99aced6-6d13-405e-8246-5a077944c138)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/444ef70b-bb40-4bef-bfc3-b8e0da568bbb)
-![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/c494bb21-6252-42f3-ab20-a4f6ff3b623f)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ea762b65-c20f-41e1-9df4-a209414ae986)
 
 ## U3 Setup
 
@@ -38,4 +38,11 @@ Repeat these steps for all the new VM's (u1, u2, u3)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/7e585219-9498-4f92-801e-c0da536f77c7)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/585fe4ee-a9f6-4fe8-8d1f-eda4ea5943b0)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/444ef70b-bb40-4bef-bfc3-b8e0da568bbb)
-![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/61a7f3cf-d5d3-47b8-ac9f-510fa4a47b09)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ee44df15-d9bf-43a8-9db5-43157ad377ca)
+
+## Troubleshooting
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d66de29b-7b46-40bc-926d-de4b5d3742ea)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/cf5495af-a5d5-47f1-a336-df89a76c006e)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/8553512c-65c7-4fb2-b8e5-9a42944e7f69)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/9b835a49-52ac-4e74-8509-56f1f2f5de00)
