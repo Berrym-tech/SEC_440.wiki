@@ -16,8 +16,15 @@ Repeat these steps for all the new VM's (u1, u2, u3)
 ## U1 Setup
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/35ee7aa2-3125-4238-af5e-283597b22073)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e3d382ca-de9c-4d58-9280-86f2d4506514)
 
 ## U2 Setup
 
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/cf0c9f1d-d3b9-4a36-bf29-e9befc4f0ff9)
+
 ## U3 Setup
+
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d15b0c61-40cd-418f-9cb1-b403053593d7)
 
