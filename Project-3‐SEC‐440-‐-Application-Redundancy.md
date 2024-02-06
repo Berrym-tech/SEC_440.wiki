@@ -61,6 +61,7 @@ To do this log into root on both your HA servers and enter the haproxy.cfg file
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/50592cda-761f-40fc-b293-15c71c1ec269)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/40a93b44-0b03-4fb9-be39-b52296c799d4)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e7edfc64-f5dd-44a6-b4c6-d67814fb05cf)
 
 ## Troubleshooting
 
