@@ -21,6 +21,7 @@ Repeat these steps for all the new VM's (u1, u2, u3). After you have repeated th
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/eba7ecdd-f4c5-4057-960f-db3ae0daecc3)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/444ef70b-bb40-4bef-bfc3-b8e0da568bbb)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/da663993-3802-4e20-b770-33f1b137bed2)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/18e907d0-fe9d-4008-bc8b-d3d53b125595)
 
 ## U2 Setup
 
@@ -31,6 +32,7 @@ Repeat these steps for all the new VM's (u1, u2, u3). After you have repeated th
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/444ef70b-bb40-4bef-bfc3-b8e0da568bbb)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ea762b65-c20f-41e1-9df4-a209414ae986)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ea29767b-6f33-4ce2-8a54-64491c488db0)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a38d7f06-1954-419c-8549-8e76a574a7f8)
 
 ## U3 Setup
 
@@ -41,7 +43,15 @@ Repeat these steps for all the new VM's (u1, u2, u3). After you have repeated th
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/444ef70b-bb40-4bef-bfc3-b8e0da568bbb)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ee44df15-d9bf-43a8-9db5-43157ad377ca)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/82b314c0-025a-486e-9480-e1892c35c023)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/9da4eb7c-f498-47cf-b952-f992babd3beb)
 
+
+## After Config of DB Server Cluster
+
+After you have setup your cluster and everything is working run the secure installation on the Master DB server. For me this is on U1.
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/c5d9f9f2-9897-44d3-83dc-a73526299ec3)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/243407fd-faee-4efb-af95-678ddec5e475)
 
 ## Troubleshooting
 
