@@ -7,3 +7,17 @@ The first steps we need to do are a basic configuration of our 3 new VM's (u1, u
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/b506b5aa-dac4-4869-b944-4cedbb29f3ff)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/4ca35dd1-872c-49a6-a336-fa838c7d9f41)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e619f74f-ffc1-4640-8fc6-17637e7619bb)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/af501728-3789-435c-b68c-abd21ea1bee0)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/975aca2c-0f8b-4488-8092-49e06d444b65)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/268db95d-955a-40b0-9d06-429023599330)
+
+Repeat these steps for all the new VM's (u1, u2, u3)
+
+## U1 Setup
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/35ee7aa2-3125-4238-af5e-283597b22073)
+
+## U2 Setup
+
+## U3 Setup
+
