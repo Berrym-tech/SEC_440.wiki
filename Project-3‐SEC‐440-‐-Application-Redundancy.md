@@ -42,7 +42,8 @@ Repeat these steps for all the new VM's (u1, u2, u3). After you have repeated th
 
 ## Troubleshooting
 
+Comment out Bind Address on the 50-Server.cnf file on each VM
+
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d66de29b-7b46-40bc-926d-de4b5d3742ea)
-![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/cf5495af-a5d5-47f1-a336-df89a76c006e)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/8553512c-65c7-4fb2-b8e5-9a42944e7f69)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/9b835a49-52ac-4e74-8509-56f1f2f5de00)
