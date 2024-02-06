@@ -18,16 +18,20 @@ Repeat these steps for all the new VM's (u1, u2, u3)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/35ee7aa2-3125-4238-af5e-283597b22073)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e3d382ca-de9c-4d58-9280-86f2d4506514)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/c31a8456-1f0f-4a0b-acd0-4769ffecf3e6)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/eba7ecdd-f4c5-4057-960f-db3ae0daecc3)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/66d19aa6-e693-41c4-90f1-bfcb8840cd61)
 
 ## U2 Setup
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/dd0de989-c3db-482a-b66e-7f5e60e292dc)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/cf0c9f1d-d3b9-4a36-bf29-e9befc4f0ff9)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/85adb8ba-0771-4559-b93f-891b2c55503c)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/b99aced6-6d13-405e-8246-5a077944c138)
 
 ## U3 Setup
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/2ede355d-5493-4794-b36b-adc20514a990)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d15b0c61-40cd-418f-9cb1-b403053593d7)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/7e585219-9498-4f92-801e-c0da536f77c7)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/585fe4ee-a9f6-4fe8-8d1f-eda4ea5943b0)
 
