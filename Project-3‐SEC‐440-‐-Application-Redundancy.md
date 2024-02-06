@@ -25,6 +25,6 @@ Repeat these steps for all the new VM's (u1, u2, u3)
 
 ## U3 Setup
 
-
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/2ede355d-5493-4794-b36b-adc20514a990)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d15b0c61-40cd-418f-9cb1-b403053593d7)
 
