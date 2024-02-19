@@ -63,6 +63,34 @@ To do this log into root on both your HA servers and enter the haproxy.cfg file
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/40a93b44-0b03-4fb9-be39-b52296c799d4)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e7edfc64-f5dd-44a6-b4c6-d67814fb05cf)
 
+## Tiered Web Application
+
+For this I ran this command on both my web servers:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/9685a1e6-ca09-4e88-ad6a-5d29686075ed)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/63c532cf-dd8b-4fc4-ae57-82212e30f7dc)
+
+After this ran I needed to run this command on both Web Servers
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/587261d0-b70e-4a30-bdb8-01ab62571d7a)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/b49469aa-d510-4762-9d8f-6068ab0eb7b6)
+
+Once these commands ran I needed to restart apache:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/9a497df5-b6ed-4dcd-aaf9-4287758f8862)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/0d920486-7078-42aa-a3b9-26087667c2f9)
+
+After Apache restarted, we need to create a php file
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/937e4485-8fe7-4c98-b623-137505e1743f)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/4c81a344-b71d-4804-91a9-710fd0031254)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/de03dd40-6356-4466-af35-b266e776551d)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/afac9795-3316-46a9-97ee-a95a4e02037e)
+
+After this is done restart apache then go to Xubuntulan and navigate to http://yourwebip/info.php and you should see something similar to this:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/df8692d8-998a-4e55-832a-5a2bc6c63ebb)
+
 ## Troubleshooting
 
 Comment out Bind Address on the 50-Server.cnf file on each VM
