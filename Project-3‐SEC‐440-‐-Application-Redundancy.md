@@ -53,7 +53,14 @@ After you have setup your cluster and everything is working run the secure insta
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/c5d9f9f2-9897-44d3-83dc-a73526299ec3)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/243407fd-faee-4efb-af95-678ddec5e475)
 
-After this is set we need to load balance our cluster.
+After this I set a God user in the database:
+
+sudo mysql -u root -p
+CREATE USER 'maxwell-adm'@'%' IDENTIFIED BY '(password goes here)';
+GRANT ALL PRIVILEGES ON *.* TO 'maxwell-adm'@'%' WITH GRANT OPTION;
+FLUSH PRIVILEGES;
+
+After I set this I load balanced my cluster.
 
 ## Load Balancing Cluster
 
