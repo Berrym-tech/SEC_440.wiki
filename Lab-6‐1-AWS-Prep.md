@@ -22,8 +22,11 @@ Deliverable 5:
 
 Deliverable 6:
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/860465ce-45a3-4443-af4f-3a8d9f80d404)
+
 Deliverable 7:
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/44fd339d-b79a-4e52-a545-eac420475e67)
 
 # Navigational Steps
 ## Step 1: Create a key pair
@@ -105,3 +108,40 @@ After this is set you need to go into your security group and make the following
 
 ## Step 6: Window Instance
 
+First you need to create a new Security Group called Windows-Server
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/f72aff24-cf89-4c7d-9f6b-a4044e2a8b5c)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/30a86bd8-e2bd-40b8-bc32-40a1991f8b79)
+
+Navigate back to instances and click on a new instance in the top right hand corner
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ca732abf-1c48-4d83-a7dc-787791aee95f)
+
+After this is done, configure the new instance with the following
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/3865420a-017b-4bc4-9cc9-f1542911258f)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a7bfadfd-66b6-4eeb-be22-8cc81538f60a)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/8ea389ad-21b5-4897-9f49-f6c3578a711c)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/f23f8147-e5a8-48b9-ad2b-fe7fa70c41aa)
+
+After you have created the instance, to get the following Windows Generated password look below
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/79e8db4a-44dd-477a-8702-20363d3f5d76)
+
+You will then need to decrypt the password 
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/40c69bfa-353d-4c81-84b7-d8578ffb8ff8)
+
+After this is done install remmina on your Linux computer to be able to RDP.
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/34272191-be88-45bb-99e2-c52ea2ba74aa)
+
+Open up Remmina, and connect to the computer
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/1e3d4bfb-a97b-4d9d-a555-4578c3d650dc)
+
+## Step 7: Clean up your instances
+
+To terminate an instance look at the screenshot below
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/dea36de2-b8e4-435c-bae1-7e3e76f64c2b)
