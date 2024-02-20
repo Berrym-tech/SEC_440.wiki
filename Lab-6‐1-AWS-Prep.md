@@ -10,6 +10,8 @@ Deliverable 2:
 
 Deliverable 3:
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/0fdb3ed5-51ea-4635-86bc-d3de273a4e8b)
+
 Deliverable 4:
 
 Deliverable 5:
@@ -81,3 +83,5 @@ Once you have clicked on Launch an Instance, configure the following
 Once the instance is launched, in the bottom right click view all instances
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/f289bb44-8139-45d1-a521-ca9268921b2c)
+
+## Step 4: Connect to your instance from your SEC-440-LAN
