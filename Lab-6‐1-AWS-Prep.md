@@ -2,6 +2,8 @@
 
 Deliverable 1:
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/cf957e83-9abe-4d61-8a3d-15f0dbbba10d)
+
 Deliverable 2:
 
 Deliverable 3:
@@ -18,3 +20,26 @@ Deliverable 7:
 # Navigational Steps
 
 Click the left bar and click on All Services:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/28c6ffba-2c4e-4551-9766-e7efbf621f83)
+
+Then under Compute select EC2
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/68d73da4-6026-495f-af90-2765e85c0dbf)
+
+Then select key pairs
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/5b0c0790-579b-4056-839c-1006302b807d)
+
+In the top right click on Create key pair
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/bfa82da6-8ada-4c87-a595-d680f1b0a01f)
+
+Configure everything to look similar to this
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/3b62e8f9-8122-482a-b08b-edd9022543f4)
+
+Then create the Key pair, Once this is created the keypair will download to your browser. I saved it to both Google drive and on my Desktop so I don't lose it:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/425466fa-c927-4bd8-b550-e10d63f18ad8)
+
