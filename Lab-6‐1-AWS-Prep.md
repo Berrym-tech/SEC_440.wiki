@@ -65,3 +65,19 @@ Then at the bottom click on create Security Group
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/eb783bfc-356d-4b02-9dca-dc0ef0df79e3)
 
 ## Step 3: Launch an instance
+
+Go back to the EC2 Dashboard and Navigate to Launch instance
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/bd873e1a-e707-4197-a365-bc453b6492e6)
+
+Once you have clicked on Launch an Instance, configure the following
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/c9dda058-4504-4041-b47f-1ddf58df756c)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/5585244d-d2de-4b92-8b98-6fe3c5c7833b)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d2b2aac4-89b8-4411-aea5-80a5cbbcbe17)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/1af8d7cb-dec3-4157-b2d3-6d26989644ba)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a3dc2f40-e97e-4291-bda4-81853295fca9)
+
+Once the instance is launched, in the bottom right click view all instances
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/f289bb44-8139-45d1-a521-ca9268921b2c)
