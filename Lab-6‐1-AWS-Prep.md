@@ -6,6 +6,8 @@ Deliverable 1:
 
 Deliverable 2:
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/466b6685-9290-4b2c-96ec-3a434211ff89)
+
 Deliverable 3:
 
 Deliverable 4:
@@ -18,7 +20,7 @@ Deliverable 7:
 
 
 # Navigational Steps
-
+## Step 1: Create a key pair
 Click the left bar and click on All Services:
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/28c6ffba-2c4e-4551-9766-e7efbf621f83)
@@ -43,3 +45,23 @@ Then create the Key pair, Once this is created the keypair will download to your
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/425466fa-c927-4bd8-b550-e10d63f18ad8)
 
+## Step 2. Create a security group
+
+Next go back to the dashboard and click on security groups:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/908caf73-3d70-46d2-a331-8b739057522a)
+
+In the top right click on Create security group
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a192dc8d-a189-4e41-b99d-e1862a1bd905)
+
+Fill in the following for security groups
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/39a6f055-2049-4066-bf7f-899b355a0faa)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/b09115b7-c24a-44e2-b790-58ec9e21147d)
+
+Then at the bottom click on create Security Group
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/eb783bfc-356d-4b02-9dca-dc0ef0df79e3)
+
+## Step 3: Launch an instance
