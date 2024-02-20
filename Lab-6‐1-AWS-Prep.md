@@ -14,7 +14,11 @@ Deliverable 3:
 
 Deliverable 4:
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/6b82bfba-f679-4f88-a28e-dad2b27f1735)
+
 Deliverable 5:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/82ec72f5-4a0f-42a0-b3ce-77134d04e33e)
 
 Deliverable 6:
 
@@ -85,3 +89,19 @@ Once the instance is launched, in the bottom right click view all instances
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/f289bb44-8139-45d1-a521-ca9268921b2c)
 
 ## Step 4: Connect to your instance from your SEC-440-LAN
+
+Make sure you have your SSH key on your SEC-440-LAN computer and run the chmod command to give it the correct permissions.
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d2525a97-86ef-4efa-8384-559d1a58c281)
+
+## Step 5: Set up Web Server on your Instance
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/7a803ced-8cf3-4f5f-ae65-4b6079083564)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/03a568b0-a01a-42d2-91db-723350720748)
+
+After this is set you need to go into your security group and make the following changed then save
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/9f400f8e-edf6-49cc-bc00-f211bcf80c14)
+
+## Step 6: Window Instance
+
