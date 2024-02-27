@@ -1,6 +1,7 @@
 # Deliverables
 
 Deliverable 1: 
+
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d769afe7-e7f8-497d-8051-5cd83faf4fc4)
 
 Deliverable 2:
@@ -57,3 +58,5 @@ I also changed the listening port from 80 to 8080
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ac57642e-8331-45b5-8b8a-e4e9addce244)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/01a87474-f0ac-4937-94e3-0d6e15679ffb)
+
+
