@@ -6,6 +6,11 @@ Deliverable 1:
 
 Deliverable 2:
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/86bf4eef-84d6-4ad6-93d8-cbe8b5e7892a)
+
+Deliverable 3:
+
+
 # Steps
 
 The first step is to make a new Ubuntu instance
@@ -50,13 +55,14 @@ When this was all done I moved onto installing apache on the AWS-Ubuntu server. 
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/166ed5b1-6402-40d5-9e73-0981b6045c7f)
 
-After Apache was installed, I made a new html file under the /var/www/html folder location and gave everyone read permissions
+After Apache was installed, I made a new html file under the /var/www/html folder location and gave everyone read permissions using chmod 644 index.html
 
-![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e07697d5-e727-4ea9-8889-6db7c1d88c7d)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/74abf467-3211-4152-90e6-ca429f6f4d60)
 
 I also changed the listening port from 80 to 8080
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ac57642e-8331-45b5-8b8a-e4e9addce244)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/01a87474-f0ac-4937-94e3-0d6e15679ffb)
 
+After this was complete
 
