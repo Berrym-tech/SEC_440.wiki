@@ -1,5 +1,10 @@
 # Deliverables
 
+Deliverable 1: 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d769afe7-e7f8-497d-8051-5cd83faf4fc4)
+
+Deliverable 2:
+
 # Steps
 
 The first step is to make a new Ubuntu instance
@@ -36,6 +41,19 @@ For the [Peer] Section on both I used the public key for the opposite server. Fo
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ea073dd3-787f-48af-916e-2517a84b0864)
 
+After everything is setup and configured I tried using ssh to get into my Xubuntu-LAN VM from my AWS VM.
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d263cd09-50f0-46e9-8e3b-2e0f7451a1f5)
 
+When this was all done I moved onto installing apache on the AWS-Ubuntu server. This was done in root and I ran the command apt-get install apache2
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/166ed5b1-6402-40d5-9e73-0981b6045c7f)
+
+After Apache was installed, I made a new html file under the /var/www/html folder location and gave everyone read permissions
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e07697d5-e727-4ea9-8889-6db7c1d88c7d)
+
+I also changed the listening port from 80 to 8080
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ac57642e-8331-45b5-8b8a-e4e9addce244)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/01a87474-f0ac-4937-94e3-0d6e15679ffb)
