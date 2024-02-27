@@ -12,3 +12,24 @@ The first step is to make a new Ubuntu instance
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d0a88321-289b-437f-b4d1-5dc0846c7dc1)
 
 Once the instance has launched, ssh into it via Xubuntu-Lan
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a32fa685-9bd0-461c-8fb6-17c82fdd1eea)
+
+Next run an update command and install wireguard on both computers
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/3cf1cbcf-2bfa-4451-bde5-331d93bfb09a)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a9c6c4d7-cf6d-49a0-8abd-9f567ec4c4b6)
+
+Next I elevated both accounts to root and went to the /etc/wireguard folder
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/76df15cc-f9f3-489d-a102-a04dee5fdfd8)
+
+I then ran the wg genkey commands on both to generate a key. After this is done I had to start setting up the configurations for wireguard
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d40dec68-0206-45fe-99f9-7941027da438)
+
+After this was done I created a wire.conf file using the touch command and filled it in with the following
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/136ee3cd-eb51-4740-8655-087990500a13)
+
+
