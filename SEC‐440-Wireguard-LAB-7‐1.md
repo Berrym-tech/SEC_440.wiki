@@ -32,4 +32,10 @@ After this was done I created a wire.conf file using the touch command and fille
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/136ee3cd-eb51-4740-8655-087990500a13)
 
+For the [Peer] Section on both I used the public key for the opposite server. For example I used my Ubuntu-LAN's public key on my AWS server and vice versa. After the configuration is complete, amend the security group in AWS to allow all ICMP traffic and to allow UDP inbound on port 51900
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ea073dd3-787f-48af-916e-2517a84b0864)
+
+
+
 
