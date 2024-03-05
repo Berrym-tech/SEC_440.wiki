@@ -10,6 +10,7 @@ Deliverable 2:
 
 Deliverable 3:
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/095be8a3-3e99-475c-9861-1a30883d1712)
 
 # Steps
 
@@ -64,5 +65,9 @@ I also changed the listening port from 80 to 8080
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ac57642e-8331-45b5-8b8a-e4e9addce244)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/01a87474-f0ac-4937-94e3-0d6e15679ffb)
 
-After this was complete
+After this was complete I edited the wg0.conf file and added the following
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/90366f8c-5d68-480c-be90-af5ab205dde9)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/c94f3c3c-ffda-4b81-bcb2-fae66875d724)
+
 
