@@ -70,4 +70,6 @@ After this was complete I edited the wg0.conf file and added the following
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/90366f8c-5d68-480c-be90-af5ab205dde9)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/c94f3c3c-ffda-4b81-bcb2-fae66875d724)
 
+# Reflection
 
+This lab gave me little trouble and was very straight forward. The only problem that I ran into was with the last portion of forwarding the Xubuntu-Lan interface to AWS. I just had my interfaces a bit screwed up and needed to change them to the correct interfaces. Once this was done everything was working perfectly.
