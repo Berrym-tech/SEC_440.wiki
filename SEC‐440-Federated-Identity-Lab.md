@@ -14,12 +14,17 @@ For the POST request for the github.com session I found that it had cached my lo
 
 Deliverable 4:
 
+I could not find the exact request while using Web Dev Tools in Firefox Network but I was able to find the request while in the Terminal
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/dbeacd6e-bdf2-446a-893e-f0f94fa64f40)
 
 Deliverable 5:
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/78fed757-891e-4fb5-bdcd-b793e5e892a6)
 
 Deliverable 6:
 
+https://github.com/Berrym-tech/SEC_440 
 
 Deliverable 7:
 
@@ -78,7 +83,20 @@ I then ran the script I just created and parsed to the webpage
 
 ## Step 3 Monitor the OAuth process using Firefox Developer mode
 
+Deliverables 1 - 6
+
 ## Step 4 Create an OAuth “prod” app on Github
+
+For this step, Create a new Ubuntu 22.04 LTS instance and modify the EC2 Security group so that port 5000 is allowed through.
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/17143f29-a39f-4091-996f-088b841f1450)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/670e9e7b-71a9-4104-80a1-1504c6f26b3f)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/3b9f063a-cf07-403d-b5dc-b7e72bd76600)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/02f7d62c-b89c-4735-b2ac-a225b4bd2257)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/0c974b34-08ff-47fe-852f-beb5743006bf)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/bf6d1d5a-7b06-42e5-b866-5c25be4cb4b1)
+
+After the new instance has launched, repeat steps from step 1 to create a new github OAuth app called PROD on the EC2 server.
 
 ## Step 5 Clone and update the Flask app to an AWS EC2 instance - and configure to use the OAuth “Prod” app
 
