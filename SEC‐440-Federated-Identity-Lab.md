@@ -29,7 +29,6 @@ https://github.com/Berrym-tech/SEC_440
 Deliverable 7:
 
 
-
 # Steps
 
 ## Step 1 Create an OAuth “test” app on Github
@@ -100,7 +99,17 @@ After the new instance has launched, repeat steps from step 1 to create a new gi
 
 ## Step 5 Clone and update the Flask app to an AWS EC2 instance - and configure to use the OAuth “Prod” app
 
+To do this I made a second webapp.py file on my AWS server called webapp2.py and did the following commands to set everything up.
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/07c70ee8-770e-4335-b285-923558c9d8ce)
+
+once this was done I ran the following commands from Step 2 on my new AWS instance to create the oauth request.
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/065a4ad0-d9be-4cce-a9fc-8084dfd27e5c)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/594bf4c7-fda6-4711-a0c8-7c3afdc41df6)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ed6a0b76-91c5-4814-83f2-d3b486f48a36)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/26be66b3-9f11-4630-af39-726edf5840c0)
 
 ## Step 6 Reflection
 
+The only part of this lab that I found hard was the last step. Step 5 was the only step that gave me some trouble because I screwed up when I created the new scripts to start the oauth and it caused my entire system to get screwed up. Once I fixed the mistake I was able to finish up the lab.
