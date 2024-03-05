@@ -29,8 +29,6 @@ https://github.com/Berrym-tech/SEC_440
 Deliverable 7:
 
 
-Deliverable 8:
-
 
 # Steps
 
@@ -98,7 +96,11 @@ For this step, Create a new Ubuntu 22.04 LTS instance and modify the EC2 Securit
 
 After the new instance has launched, repeat steps from step 1 to create a new github OAuth app called PROD on the EC2 server.
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/c109f655-4f5e-4359-aa65-d4c277230af0)
+
 ## Step 5 Clone and update the Flask app to an AWS EC2 instance - and configure to use the OAuth “Prod” app
+
+
 
 ## Step 6 Reflection
 
