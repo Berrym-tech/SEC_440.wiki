@@ -28,6 +28,7 @@ https://github.com/Berrym-tech/SEC_440
 
 Deliverable 7:
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/29e5ed1e-fa90-47af-8106-5d8cdba402be)
 
 # Steps
 
