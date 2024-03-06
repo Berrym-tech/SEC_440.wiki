@@ -110,6 +110,10 @@ once this was done I ran the following commands from Step 2 on my new AWS instan
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/ed6a0b76-91c5-4814-83f2-d3b486f48a36)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/26be66b3-9f11-4630-af39-726edf5840c0)
 
+After I was done I navigated to my AWS public DNS address at port 5000 and saw this
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e7c55e44-1927-45bc-a0dc-462c087b6ee1)
+
 ## Step 6 Reflection
 
 The only part of this lab that I found hard was the last step. Step 5 was the only step that gave me some trouble because I screwed up when I created the new scripts to start the oauth and it caused my entire system to get screwed up. Once I fixed the mistake I was able to finish up the lab.
