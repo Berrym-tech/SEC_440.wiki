@@ -9,7 +9,7 @@ After this is correct, Power on the virtual machine and run sconfig in cmd.
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/de295072-2659-456b-9124-04f421d4407c)
 
-Once run do the following, Set Updates to Manual, set timezone to EST and set the hostname to AD01
+Once run do the following, Set Updates to Manual, set time zone to EST and set the hostname to AD01
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/423f934a-4437-476f-b26c-35b3b5c8f4ca)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/1b211086-7272-4dd6-986f-7964ff7aae2e)
@@ -42,8 +42,22 @@ After the initial setup you need to configure DNS, DHCP and the Domain Controlle
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/9c4e5cff-f8e2-4e5c-8b90-a65948e9e7c9)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/3be33d92-0a83-4cc3-bc3b-82d690617767)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/77ac9132-3172-4eb1-97a9-18a61f792f89)
-![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/71466dc1-2b0b-4d3b-a499-2838a7e30659)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/91cd0116-67c4-427e-8dea-32aa7bc61460)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/317e4748-26d5-47c5-b0d6-72133f85d317)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a597cd57-b9cd-4275-94ec-c9b9c72197c0)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/f92848a8-fb04-4d2c-8854-adbea0b79d84)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e0030b24-7bba-449f-9289-e87a3d681c14)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/f3af8723-f06a-4c6f-a497-7fc913212887)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/331ddeaa-acc6-4f35-b9e4-9cc991467b2e)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/8e5e713e-5c01-43da-8948-6b012c1fa9e5)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/bbcade18-21f2-42af-84d7-c34daf03e957)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/58196cad-a109-4ff8-91c2-a0dfa6712bbd)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/c2fd1062-673d-47c2-8dac-af8a94a74e6a)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a44e0026-fa97-4435-be5c-9b2cb93033a1)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/f71eb2dd-daaf-4c4a-b708-f12cbbb5404f)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/7d218c54-2329-4b6a-898a-0674a9384c4c)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/5370e15f-cdad-4d99-b658-19865d68f953)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/0f71f257-5c52-44ef-9856-879fc3187f08)
 
 Once all that has been configured, Create a Domain User as Well as a Super Admin.
 
@@ -51,6 +65,21 @@ Once all that has been configured, Create a Domain User as Well as a Super Admin
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d4a74e4e-c392-4423-8a92-9736ad264c8c)
 
 ## FS01
+
+Make sure the FS01 Server is on the LAN network
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/af2e2341-a9b8-448d-9c0f-b026891fd47b)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/f711e1c1-bf04-4069-aa97-75ce4e727d0f)
+
+Once the server is powered on, run the sconfig command and do the following, Set Updates to Manual, set time zone to EST and set the hostname to FS01
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/c6930810-8ef4-48b2-bacd-c26cc467acd3)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/96199e69-e25c-48f9-a6a6-8150cad0a378)
+
+After this is set, change the IP and Domain Join it
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/af3d7aa1-a66c-4bce-bdc9-38700f2ef597)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/63f7545b-fe58-4c6b-bb23-eea91eba0712)
 
 ## WKS1
 
