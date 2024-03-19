@@ -2,6 +2,18 @@
 
 Deliverable 1:
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/77e33a9b-ae3b-48e0-b6ae-65a2ff65e633)
+
+Deliverable 2:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/2f2a3dfb-306c-4bd6-a2ef-30462f202a7a)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/da3a1845-db67-4c76-b9b3-1632ddfdd22f)
+
+Deliverable 3:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/7819782a-0a32-47b8-8a7a-682c907adc41)
+
+Deliverable 4:
 
 
 
@@ -102,6 +114,12 @@ Once installed navigate to this address it gives you
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/70f69427-343b-49e0-b50b-ee6017993eb8)
 
+### Windows Admin Center
+
+To Setup Extentions, Navigate to settings:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/795b75b8-e79e-4ced-9764-016db4c70f15)
+
 
 ## WKS1
 Next up is to set the workstation to the LAN network
@@ -112,4 +130,15 @@ Power it on, Domain Join and use DHCP and then we are done with it. Domain Join 
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/341402b7-e95d-4c80-9d56-957e8ba7ff41)
 
-# Reflection
+Then under the gateway portion of the left side select extensions
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a1756517-85fe-4223-b5bb-bf3455458bf2)
+
+Once here install the extention for Active Directory and DNS
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/eb28f451-ba6e-4674-9b71-d8009d50d574)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/887719c0-54bc-484d-a3d8-549d788059af)
+
+Next we want to invoke a remote powershell commandline from WKS1 to AD01. To do this we navigate to https://FS01.maxwell.local on our WKS1 through a browser, select AD01 and navigate down to the powershell portion:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/002f86e1-588e-4132-b483-3b33c2b9e46f)
