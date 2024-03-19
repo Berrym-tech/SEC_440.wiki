@@ -142,3 +142,21 @@ Once here install the extention for Active Directory and DNS
 Next we want to invoke a remote powershell commandline from WKS1 to AD01. To do this we navigate to https://FS01.maxwell.local on our WKS1 through a browser, select AD01 and navigate down to the powershell portion:
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/002f86e1-588e-4132-b483-3b33c2b9e46f)
+
+Next we need to create a GPO for WinRM so that we can remote into our Workstation computer. To do this I created a new OU for my Workstation computer
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e74e5ad5-83c7-481e-a6b7-aefcce6a7e6d)
+
+I then made a new group policy for the OU
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/e3c5097e-1147-4fc1-b9fb-29a79aa6326d)
+
+From here I edited the Group Policy
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/45c238c9-e87b-45d8-8160-b42297978e88)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/2fc102eb-41b8-4554-8da4-77456db1f5f5)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/92ada96e-3f87-4ac9-af76-0c0be03018da)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/5e63624a-2d16-4078-bb54-16407560bffc)
+
+
+
