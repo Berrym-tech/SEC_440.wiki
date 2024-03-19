@@ -1,5 +1,10 @@
 # Deliverables
 
+Deliverable 1:
+
+
+
+
 # Steps
 ## AD01
 First step is to make sure that your AD01 is on the LAN network.
@@ -81,7 +86,30 @@ After this is set, change the IP and Domain Join it
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/af3d7aa1-a66c-4bce-bdc9-38700f2ef597)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/63f7545b-fe58-4c6b-bb23-eea91eba0712)
 
-## WKS1
+Once everything is setup, Install windows admin center
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/12fad6cb-3947-467d-8d25-c2a67b49c8c2)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a987641e-fc31-4830-baec-2abb47ec01bf)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/50ba0123-1abf-4967-8733-cee972abba0c)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/00ae975a-d3b1-40ea-a954-13e4f1e4ed01)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/9d61123d-0eae-4e3d-8e80-27583ab43e93)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/48d6692d-2c44-4303-bd05-21d883ef6c11)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/0299754a-39a5-4437-9bbe-741df556e755)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/34bfad4b-39c9-4416-b738-4655d1d2deda)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/76535392-942b-4f1b-b8cd-b2689cbb527a)
+
+Once installed navigate to this address it gives you
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/70f69427-343b-49e0-b50b-ee6017993eb8)
+
+
+## WKS1
+Next up is to set the workstation to the LAN network
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/0388ab03-7d7b-4d39-b2a3-f851b6f213ba)
+
+Power it on, Domain Join and use DHCP and then we are done with it. Domain Join the computer by running the following command
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/341402b7-e95d-4c80-9d56-957e8ba7ff41)
 
 # Reflection
