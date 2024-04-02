@@ -38,9 +38,15 @@ Deliverable 7:
 
 Deliverable 8:
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/1e55246d-b18b-428d-a710-36c0f91afaf3)
+
 Deliverable 9:
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/64bd9c36-028c-467f-9168-fe16c6c1d4c0)
+
 Deliverable 10:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a83d4559-1399-45f4-b227-0d29f46bbd5c)
 
 Deliverable 11:
 
@@ -85,4 +91,13 @@ Once done, I ran the following commands to setup a public directory in the new u
 Then, I ran the following commands to allow permissions to view this from my Xubuntu-LAN computer
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/7ab8df90-0773-405f-a96d-081a4dc4a340)
+
+When this was finished my next task was to change the ssh port from 22 to 2222.
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/6eba3ebc-58c1-42e5-a3f2-7873332d96cc)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/148fa9c7-604d-4b64-9ba4-4bb983d0b2b3)
+
+I then went to disable su for regularuser
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/b1c053b9-74e0-447a-a6e2-968c622ddb3f)
 
