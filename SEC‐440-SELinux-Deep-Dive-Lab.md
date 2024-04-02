@@ -77,3 +77,12 @@ I then had to see if userdir was installed so I ran the following command
 After this was done I reconfigured the userdir.conf file
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/2781376f-5c48-48be-b95f-7a0c488b6fa7)
+
+Once done, I ran the following commands to setup a public directory in the new users directory 
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/35fe77e3-c649-4e7d-9f39-5221eb076fd0)
+
+Then, I ran the following commands to allow permissions to view this from my Xubuntu-LAN computer
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/7ab8df90-0773-405f-a96d-081a4dc4a340)
+
