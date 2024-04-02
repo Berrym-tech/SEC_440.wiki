@@ -76,3 +76,4 @@ I then had to see if userdir was installed so I ran the following command
 
 After this was done I reconfigured the userdir.conf file
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/2781376f-5c48-48be-b95f-7a0c488b6fa7)
