@@ -19,6 +19,32 @@ Deliverable 4:
 Deliverable 5:
 
 
+
+
+Deliverable 6a:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/b2fe3eeb-f6c7-44f5-ba70-b0055bd8856c)
+
+Deliverable 6b:
+
+
+
+
+Deliverable 7:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a847383a-44fe-48e3-9315-dbee1f6e3065)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a1eb5270-8a2d-4eac-bde0-601a8f180a64)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/3362d973-314a-46bf-a1e9-4c9bfd0cb43b)
+
+Deliverable 8:
+
+Deliverable 9:
+
+Deliverable 10:
+
+Deliverable 11:
+
+
 # Steps
 
 To start off, Navigate to your Web01 server and check to see that it can reach the internet. After you can see that your Web server can reach the internet, change the index.html file located at /var/www/html/ to include some data from this current lab.
@@ -35,4 +61,18 @@ Once this ran through I created 4 new users using the commands below
 * useradd switcheduser
 * useradd guestuser
 * useradd restrictedduser
+
+After this was done I ran through the lab and did deliverables up to 6. For deliverable 6 I ran the following commands shown in a screenshot to make a txt file with my username and hostname of the computer then used sudo to move it to the root location at var/www/html.
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/042efe79-a887-4f6c-bb65-d74913e28b38)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/7e42c0be-4fd9-4b8d-b08a-8e792c81eb08)
+
+Once this was done I did deliverable 6.
+
+
+I then had to see if userdir was installed so I ran the following command
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/034077ea-23db-4aa8-add5-67f2d5253293)
+
+After this was done I reconfigured the userdir.conf file
 
