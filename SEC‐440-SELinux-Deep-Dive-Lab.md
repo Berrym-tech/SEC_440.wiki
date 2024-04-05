@@ -50,6 +50,11 @@ Deliverable 10:
 
 Deliverable 11:
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/0dce6bae-fba8-4f91-bcb0-e96e1bcb36b8)
+
+Deliverable 12:
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d5ee5579-029b-46d1-b20a-a75da9bbea60)
 
 # Steps
 
