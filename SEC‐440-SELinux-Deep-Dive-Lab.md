@@ -18,17 +18,17 @@ Deliverable 4:
 
 Deliverable 5:
 
-
+The redhat-release file, which holds details about the CentOS Linux distribution, was relocated to the /var/www/html directory through a copying process, resulting in the file's attributes being altered to align with those of the folder.
 
 
 Deliverable 6a:
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/b2fe3eeb-f6c7-44f5-ba70-b0055bd8856c)
+* unconfined is the selinux type associated with the moved file
 
 Deliverable 6b:
 
-
-
+The redhat-release file, containing information about the CentOS Linux distribution, remains in its original context. However, if it is copied, the context will change.
 
 Deliverable 7:
 
