@@ -94,7 +94,7 @@ for root, dirs, files in os.walk(encrypted_directory_path):
 print("All files decrypted successfully.")
 
 ```
-## Mitigation
+## Mitigation with BorgBackup
 
 ```
 #!/bin/bash
