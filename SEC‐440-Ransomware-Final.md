@@ -152,4 +152,3 @@ else
     echo "Backup and/or Prune finished with errors"
 fi
 ```
-borg extract /home/maxwell/Desktop/Backups::(Archive)
