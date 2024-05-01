@@ -1,4 +1,5 @@
-# RANSOMWARE FINAL (This is for Educational Purposes only and should not be used against anyone outside of test environments)
+# RANSOMWARE FINAL 
+## This is for Educational Purposes only and should not be used against anyone outside of test environments
 
 As the attacker, our goal was to develop a basic Python script capable of encrypting files within a specific directory on our own devices, using a predefined encryption key. To maintain control and avoid unintended damage, we implemented several safeguards:
 
