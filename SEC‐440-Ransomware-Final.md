@@ -1,5 +1,17 @@
 # RANSOMWARE FINAL
 
+As the attacker, our goal was to develop a basic Python script capable of encrypting files within a specific directory on our own devices, using a predefined encryption key. To maintain control and avoid unintended damage, we implemented several safeguards:
+
+Specific Target Directory: We limited the encryption to a particular directory on the Desktop instead of targeting the entire file system. This precision helps contain the encryption process to a controlled environment, reducing the risk of widespread data loss.
+Selective File Encryption: Our script is designed to specifically target files with certain extensions, such as .txt, .pdf, and .docx. This allows us to focus on commonly used document formats that might be of particular interest or value.
+File Blacklisting: To prevent potential operational disruptions, we excluded certain file types from encryption, including .sys, .ini, and .exe. These file types are crucial for system stability and software functionality; encrypting them could render the device unusable, which is not our objective given the controlled nature of this experiment.
+The ransomware process itself involves several steps:
+
+Generating a Random Symmetric Key: Stored in memory (smem), this key is used for the encryption of files.
+Encrypting Target Files: Each file within the specified directory and matching the criteria is encrypted using smem and renamed with a new extension to indicate encryption.
+Deleting Original Files: After encryption, original files are removed to ensure the encrypted versions replace them.
+Securing the Symmetric Key: The key in memory is then cleared to secure the encryption process, and an encrypted version (smem-enc) is stored on disk, protected by a public key.
+
 ## Encryption
 
 ```
