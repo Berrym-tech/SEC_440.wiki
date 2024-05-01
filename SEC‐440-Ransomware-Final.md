@@ -107,6 +107,15 @@ print("All files decrypted successfully.")
 
 ```
 ## Mitigation with BorgBackup
+BorgBackup is a backup tool that can help protect your files from ransomware, which is a type of malware that encrypts your files and then deletes the originals. Here's a simpler explanation of how it works:
+
+Continuous and Secure Backups: BorgBackup keeps saving your files continuously. It encrypts these backups, which means that even if ransomware hits your computer, it can't mess with these saved backups.
+
+Saves Space and Time: Borg only saves the changes made since the last backup, not the whole file every time. This makes backups quicker and uses less space.
+
+Protects Backup from Changes: Once Borg makes a backup, it can be set so that nothing can change or delete it. This is really helpful if you're dealing with ransomware because it means your backups are safe.
+
+To fight against ransomware, you can schedule BorgBackup to run at certain times every day. If ransomware attacks your computer, you can use Borg to go back to your files as they were before the attack and get rid of any files the ransomware changed. This way, you can quickly recover your files and reduce any disruption caused by the ransomware.
 
 ```
 #!/bin/bash
