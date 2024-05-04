@@ -15,4 +15,28 @@ Then run through the setup wizard as shown as below selecting everything highlig
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/b04427fe-dad9-443f-bf79-e91d042c9b47)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/dd1473d8-ad3e-4b1f-9ce6-863ebf82eb14)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/cffca657-fea8-41d9-8d13-4c0d214fe35c)
-![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/6e3de347-aa92-4ca8-8731-692d18b4769f)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/a78917fc-5900-47e3-8c35-ae8322b5d79f)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/56740e33-2917-4e62-851c-eef376ee86fe)
+
+Now that tripwire has been successfully installed we need to run through configuring the policies for it. To do this we first need to get into the tripwire directory located at /etc/tripwire/
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/81615e4b-dc8d-4f6b-bc76-432e74c4d2af)
+
+From here we need to initialize the database for it using the command below and then enter the local passphrase
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/7fbf1e96-8901-4cb3-918c-4be5030de3d9)
+
+When we run this we will see a bunch of errors saying there is no such file or directory. We then need to run a command to check and see if these don't really exist or if they are in the wrong location.
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/b0662d21-7ca6-4c24-95a8-4d407ec209dc)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/99ab2d9d-8e70-4ed8-b3f4-ecb1472a291f)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/6b874645-f1da-4107-b208-b220547ec414)
+
+To fix this we need to edit the config file for tripwire. Run a nano twpol.txt once in the tripwire directory
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/2dd3eef5-a4ab-4237-8bc1-18c621e6ac84)
+
+Once in the directory make a few changes as shown as below
+
+
+
