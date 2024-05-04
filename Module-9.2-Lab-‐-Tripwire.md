@@ -38,5 +38,8 @@ To fix this we need to edit the config file for tripwire. Run a nano twpol.txt o
 
 Once in the directory make a few changes as shown as below
 
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/78c9b108-ab2d-4507-9aa6-74d94bb2d557)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/63d6ff0c-d16e-4d25-abe8-ab35bad003a0)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/1721279d-c339-4562-8bcc-169616033de4)
 
 
