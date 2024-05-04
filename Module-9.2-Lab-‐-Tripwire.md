@@ -10,11 +10,7 @@ Deliverable 2:
 
 Deliverable 3:
 
-
-
-Deliverable 4:
-
-
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/1a40ad06-e8d4-4eb0-9de5-0418d807f115)
 
 # Steps
 First step is to choose an Ubuntu based VM to use. I decided to use HA1 for this lab. The next step is to install the Tripwire package as shown as below
@@ -103,6 +99,9 @@ This might not work so we are going to move on. The next move is to setup Cron f
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/c38a350e-dcf7-4acb-84c9-4a068008b333)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/f1c30e4a-01e9-4a78-9458-43f5ce8c81a3)
 
+Once Cron has been restarted we need to run the following command to read the report.
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/681593ec-43bc-4ae1-9b34-541d448b1dc4)
 
 
 
