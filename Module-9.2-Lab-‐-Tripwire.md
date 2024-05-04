@@ -15,3 +15,4 @@ Then run through the setup wizard as shown as below selecting everything highlig
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/b04427fe-dad9-443f-bf79-e91d042c9b47)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/dd1473d8-ad3e-4b1f-9ce6-863ebf82eb14)
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/cffca657-fea8-41d9-8d13-4c0d214fe35c)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/6e3de347-aa92-4ca8-8731-692d18b4769f)
