@@ -97,7 +97,12 @@ Once run then run a new command shown below
 
 ![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/054f576f-ddaf-4e0b-8e47-753773b8b573)
 
-This might not work so we are going to move on. The next move is to setup Cron for scheduled checking. 
+This might not work so we are going to move on. The next move is to setup Cron for scheduled checking. To do this we need to edit the crontab file by running the following command and then we need to edit the file adding what is shown below
+
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/d2bd22f8-1172-486e-a8e3-2d18624179b1)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/c38a350e-dcf7-4acb-84c9-4a068008b333)
+![image](https://github.com/Berrym-tech/SEC_440/assets/71224774/f1c30e4a-01e9-4a78-9458-43f5ce8c81a3)
+
 
 
 
